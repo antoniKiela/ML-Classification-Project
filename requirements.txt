@@ -1,0 +1,10 @@
+## requirements.txt
+
+```text
+numpy
+pandas
+scikit-learn
+xgboost
+matplotlib
+seaborn
+jupyter
